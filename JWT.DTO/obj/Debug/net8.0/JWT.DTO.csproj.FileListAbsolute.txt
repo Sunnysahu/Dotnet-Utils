@@ -1,0 +1,11 @@
+C:\Users\sunny\source\repos\JWT.DTO\bin\Debug\net8.0\JWT.DTO.deps.json
+C:\Users\sunny\source\repos\JWT.DTO\bin\Debug\net8.0\JWT.DTO.dll
+C:\Users\sunny\source\repos\JWT.DTO\bin\Debug\net8.0\JWT.DTO.pdb
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\JWT.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\JWT.DTO.AssemblyInfoInputs.cache
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\JWT.DTO.AssemblyInfo.cs
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\JWT.DTO.csproj.CoreCompileInputs.cache
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\JWT.DTO.dll
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\refint\JWT.DTO.dll
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\JWT.DTO.pdb
+C:\Users\sunny\source\repos\JWT.DTO\obj\Debug\net8.0\ref\JWT.DTO.dll
